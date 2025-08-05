@@ -1,0 +1,64 @@
+@media screen and (max-width: 900px) {
+  .navbar {
+    padding: 0 10px;
+  }
+  .nav-btn {
+    padding: 10px 20px;
+  }
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+  .pillars-title {
+    font-size: 2rem;
+    padding-left: 10px;
+  }
+  .pillars-container {
+    grid-template-columns: repeat(2, 1fr);
+    padding: 0 10px;
+  }
+  .vision-title {
+    padding: 0 10px;
+  }
+  .vision-title h2 {
+    font-size: 2rem;
+  }
+  .vision-card-container {
+    grid-template-columns: 1fr;
+    padding: 0 10px;
+  }
+  .vision-quotation {
+    margin: 30px 10px;
+  }
+  .opinion h2 {
+    font-size: 2rem;
+    padding-left: 10px;
+  }
+  .opinion-table {
+    margin: 10px;
+  }
+  .news-title {
+    padding: 0 10px;
+  }
+  .news-card {
+    flex-direction: column;
+  }
+  .news-card:nth-child(2) {
+    flex-direction: column-reverse;
+  }
+  .news-image img {
+    width: 100%;
+    height: auto;
+  }
+  .donate-title {
+    margin: 1rem;
+  }
+  .donate-amount {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin: 10px;
+  }
+  .donate-other {
+    margin: 10px;
+  }
+}

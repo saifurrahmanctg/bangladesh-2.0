@@ -1,0 +1,436 @@
+/* Universal styling */
+* {
+  .container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 0;
+    font-family: "Fira Sans", sans-serif;
+  }
+}
+body {
+  background-color: #f5f5f5;
+}
+.header {
+  margin-top: 20px;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+}
+.nav-logo {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #0e0e0e;
+  cursor: pointer;
+}
+.nav-btn {
+  border: 1px solid #006a50;
+  border-radius: 8px;
+  padding: 15px 30px;
+  background: none;
+  cursor: pointer;
+}
+.nav-btn a {
+  font-size: 1.5rem;
+  text-decoration: none;
+  color: #006a50;
+  font-weight: bold;
+}
+.hero {
+  background-color: #c6e4d6;
+  border-radius: 1.5rem;
+  display: flex;
+  gap: 4rem;
+  justify-content: space-between;
+  align-items: center;
+  padding: 5rem 3.5rem;
+}
+.hero-text h4 {
+  font-size: 1.5rem;
+  font-weight: medium;
+  color: rgba(14, 14, 14, 0.5);
+  margin-bottom: -1rem;
+}
+.hero-text h1 {
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: #0e0e0e;
+  margin-bottom: 1.5rem;
+}
+
+.hero-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 15px 30px;
+  background: #006a50;
+  cursor: pointer;
+}
+.hero-btn a {
+  font-size: 1.1rem;
+  text-decoration: none;
+  color: #ffffff;
+  font-weight: semibold;
+}
+
+/* Pillars section styling */
+.pillars {
+  margin-top: 5rem;
+}
+.pillars-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #0e0e0e;
+  margin-bottom: 2rem;
+}
+.pillars-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 1.5rem;
+}
+.pillar {
+  border: 1px solid rgba(14, 14, 14, 0.15);
+  background-color: #ffffff;
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+}
+.pillar h3 {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: rgba(14, 14, 14, 0.8);
+  margin-bottom: 1rem;
+}
+.pillar p {
+  font-size: 1rem;
+  font-weight: normal;
+  line-height: 1.5rem;
+  color: rgba(14, 14, 14, 0.7);
+}
+
+/* Vision section styling */
+.vision {
+  margin-top: 5rem;
+}
+.vision-title h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #0e0e0e;
+  margin-bottom: 2rem;
+}
+.vision-title p {
+  font-size: 1rem;
+  font-weight: normal;
+  line-height: 1.5rem;
+  text-align: justify;
+  color: rgba(14, 14, 14, 0.7);
+}
+.vision-card-container {
+  margin-top: 2rem;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 1.5rem;
+}
+.vision-card {
+  border-radius: 1rem;
+  padding: 2rem;
+}
+.vision-card:nth-child(1) {
+  background-color: rgba(84, 144, 245, 0.2);
+}
+.vision-card:nth-child(2) {
+  background-color: rgba(198, 228, 214, 1);
+}
+.vision-card:nth-child(3) {
+  background-color: rgba(247, 235, 207, 1);
+}
+.vision-card h3 {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: rgba(14, 14, 14, 0.8);
+  margin-bottom: 1rem;
+}
+.vision-card p {
+  font-size: 1rem;
+  font-weight: normal;
+  line-height: 1.5rem;
+  color: rgba(14, 14, 14, 0.6);
+}
+.vision-btn-1,
+.vision-btn-2,
+.vision-btn-3 {
+  border: none;
+  border-radius: 8px;
+  padding: 12px 20px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: semibold;
+  color: #ffffff;
+}
+.vision-btn-1 {
+  background: #5490f5;
+}
+.vision-btn-2 {
+  background: #09a15c;
+}
+.vision-btn-3 {
+  background: #ffc239;
+}
+.vision-quotation {
+  background-color: #ffffff;
+  border: 1px solid rgba(14, 14, 14, 0.15);
+  border-radius: 1.5rem;
+  margin-top: 2rem;
+  text-align: justify;
+  padding-top: 1rem;
+}
+.vision-quote-text {
+  background: url(../images/quote-bg.png);
+  background-repeat: no-repeat;
+  margin: 1.5rem;
+  padding-bottom: 1rem;
+}
+.vision-quote-text p {
+  font-size: 1rem;
+  font-weight: normal;
+  color: rgba(14, 14, 14, 0.6);
+  padding-top: 1.5rem;
+  margin-bottom: 2rem;
+}
+.vision-quote-text h3 {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: rgba(14, 14, 14, 0.8);
+  margin-bottom: -2rem;
+}
+/* Opinion section styling */
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.opinion-table td {
+  border: 1px solid rgba(14, 14, 14, 0.15);
+}
+
+.opinion h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #0e0e0e;
+  margin-bottom: 2rem;
+}
+.opinion-table {
+  background-color: #ffffff;
+  border-radius: 1.5rem;
+  padding: 2rem;
+}
+.opinion-table th {
+  background-color: #c6e4d6;
+  font-size: 1.25rem;
+  font-weight: semibold;
+  color: #0e0e0e;
+  padding: 1.5rem;
+  text-align: left;
+}
+.opinion-table td {
+  font-size: 1rem;
+  font-weight: semibold;
+  color: #0e0e0e;
+  padding: 1.5rem;
+}
+.table-btn {
+  text-align: center;
+}
+.opinion-table td button {
+  background-color: #c6e4d6;
+  border: 1px solid rgba(14, 14, 14, 0.7);
+  border-radius: 5px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: semibold;
+}
+
+/* News section styling */
+.news {
+  margin-top: 5rem;
+}
+.news-title h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #0e0e0e;
+  margin-bottom: 2rem;
+}
+.news-title p {
+  font-size: 1rem;
+  font-weight: normal;
+  text-align: justify;
+  line-height: 1.5rem;
+  color: rgba(14, 14, 14, 0.6);
+}
+.news-container {
+  margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+.news-card {
+  background-color: #ffffff;
+  border-radius: 1.5rem;
+  padding: 2.5rem;
+  display: flex;
+  gap: 1.5rem;
+}
+.news-image img {
+  border-radius: 1.5rem;
+}
+.news-content h3 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #0e0e0e;
+  margin: 0 0 1rem 0;
+}
+.news-content p {
+  font-size: 1rem;
+  font-weight: normal;
+  text-align: justify;
+  line-height: 1.5rem;
+  color: rgba(14, 14, 14, 0.6);
+}
+.news-btn {
+  background-color: #006a50;
+  border: none;
+  border-radius: 8px;
+  padding: 13px 26px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: semibold;
+  color: #ffffff;
+}
+/* Donate section styling */
+.donate {
+  text-align: center;
+  margin: 10px;
+  margin-top: 4rem;
+}
+.donate-title {
+  max-width: 64rem;
+  margin: 0 auto;
+}
+.donate-title h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #0e0e0e;
+}
+.donate-title p {
+  font-size: 1rem;
+  font-weight: normal;
+  text-align: justify;
+  line-height: 1.5rem;
+  color: rgba(14, 14, 14, 0.6);
+}
+.donate-amount {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-top: 2rem;
+}
+.donate-amount h4 {
+  background-color: #ffffff;
+  border-radius: 1rem;
+  padding: 2.5rem;
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: rgba(14, 14, 14, 0.8);
+  margin: 0;
+}
+.donate-amount span h4 {
+  background-color: #c6e4d6;
+}
+.donate-other input {
+  max-width: 64rem;
+  width: 100%;
+  margin-top: 1.5rem;
+  padding: 20px 0;
+  border-radius: 8px;
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: rgba(14, 14, 14, 0.6);
+  border: none;
+  text-align: center;
+}
+
+/* Subscribe section styling */
+.subscribe {
+  margin-top: 4rem;
+  background-color: #c6e4d6;
+  border-radius: 1.5rem;
+}
+.subscribe-content {
+  max-width: 47rem;
+  margin: 0 auto;
+  padding: 5rem 0;
+  text-align: center;
+}
+.subscribe-content h2 {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #0e0e0e;
+  margin: 0;
+}
+.subscribe-content p {
+  font-size: 1rem;
+  font-weight: normal;
+  line-height: 1.5rem;
+  color: rgba(14, 14, 14, 0.6);
+}
+.subscribe-btn {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+.subscribe-btn input {
+  width: 100%;
+  background-color: #ffffff;
+  font-size: 1rem;
+  font-weight: 400;
+  color: rgba(14, 14, 14, 0.3);
+  border: none;
+  padding: 1.2rem 2.5rem;
+  border-top-left-radius: 8px;
+  border-bottom-left-radius: 8px;
+}
+.subscribe-btn button {
+  width: 50%;
+  background-color: #006a50;
+  border: none;
+  border-top-right-radius: 8px;
+  border-bottom-right-radius: 8px;
+  padding: 13px 26px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: semibold;
+  color: #ffffff;
+}
+
+/* Footer styling */
+.footer {
+  width: inherit;
+  background-color: #ffffff;
+  margin-top: 4rem;
+  text-align: center;
+  padding: 2rem 0;
+}
+.footer h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #0e0e0e;
+  cursor: pointer;
+}
+.footer ul {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+}
+.footer ul li {
+  list-style: none;
+}
